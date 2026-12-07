@@ -1,0 +1,802 @@
+				@font-face {
+					font-family: 'aaccountantsignature';
+					src: url('7736aAccountantSignature.woff2') format('woff2'),
+						url('7736aAccountantSignature.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.aaccountantsignature{font-family: 'aaccountantsignature' !important;}
+
+						@font-face {
+					font-family: 'wellfare';
+					src: url('4093Wellfare.woff2') format('woff2'),
+						url('4093Wellfare.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.wellfare{font-family: 'wellfare' !important;}
+
+						@font-face {
+					font-family: 'edensor-free';
+					src: url('1090Edensor-free.woff2') format('woff2'),
+						url('1090Edensor-free.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.edensor-free{font-family: 'edensor-free' !important;}
+
+						@font-face {
+					font-family: 'wedding-vintage';
+					src: url('4223Wedding-Vintage.woff2') format('woff2'),
+						url('4223Wedding-Vintage.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.wedding-vintage{font-family: 'wedding-vintage' !important;}
+
+						@font-face {
+					font-family: 'hot-chocolate';
+					src: url('1342Hot-Chocolate.woff2') format('woff2'),
+						url('1342Hot-Chocolate.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.hot-chocolate{font-family: 'hot-chocolate' !important;}
+
+						@font-face {
+					font-family: 'gilroy-bold';
+					src: url('8154Gilroy-bold.woff2') format('woff2'),
+						url('8154Gilroy-bold.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.gilroy-bold{font-family: 'gilroy-bold' !important;}
+
+						@font-face {
+					font-family: 'kristen-itc';
+					src: url('807Kristen-ITC.woff2') format('woff2'),
+						url('807Kristen-ITC.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.kristen-itc{font-family: 'kristen-itc' !important;}
+
+						@font-face {
+					font-family: 'andasia';
+					src: url('3380Andasia.woff2') format('woff2'),
+						url('3380Andasia.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.andasia{font-family: 'andasia' !important;}
+
+						@font-face {
+					font-family: 'golden-hills';
+					src: url('3940Golden-Hills.woff2') format('woff2'),
+						url('3940Golden-Hills.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.golden-hills{font-family: 'golden-hills' !important;}
+
+						@font-face {
+					font-family: 'anastasia-script';
+					src: url('3584Anastasia-Script.woff2') format('woff2'),
+						url('3584Anastasia-Script.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.anastasia-script{font-family: 'anastasia-script' !important;}
+
+						@font-face {
+					font-family: 'bernier-regular';
+					src: url('4555Bernier-Regular.woff2') format('woff2'),
+						url('4555Bernier-Regular.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.bernier-regular{font-family: 'bernier-regular' !important;}
+
+						@font-face {
+					font-family: 'bernier-shade';
+					src: url('5101Bernier-Shade.woff2') format('woff2'),
+						url('5101Bernier-Shade.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.bernier-shade{font-family: 'bernier-shade' !important;}
+
+						@font-face {
+					font-family: 'bernier-distressed';
+					src: url('9146Bernier-Distressed.woff2') format('woff2'),
+						url('9146Bernier-Distressed.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.bernier-distressed{font-family: 'bernier-distressed' !important;}
+
+						@font-face {
+					font-family: 'space-grotesk';
+					src: url('6187Space-Grotesk.woff2') format('woff2'),
+						url('6187Space-Grotesk.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.space-grotesk{font-family: 'space-grotesk' !important;}
+
+						@font-face {
+					font-family: 'precious';
+					src: url('2604Precious.woff2') format('woff2'),
+						url('2604Precious.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.precious{font-family: 'precious' !important;}
+
+						@font-face {
+					font-family: 'country-wedding';
+					src: url('6146Country-Wedding.woff2') format('woff2'),
+						url('6146Country-Wedding.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.country-wedding{font-family: 'country-wedding' !important;}
+
+						@font-face {
+					font-family: 'artifak-element';
+					src: url('4745Artifak-Element.woff2') format('woff2'),
+						url('4745Artifak-Element.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.artifak-element{font-family: 'artifak-element' !important;}
+
+						@font-face {
+					font-family: 'century';
+					src: url('4128Century.woff2') format('woff2'),
+						url('4128Century.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.century{font-family: 'century' !important;}
+
+						@font-face {
+					font-family: 'betterlett';
+					src: url('6921Betterlett.woff2') format('woff2'),
+						url('6921Betterlett.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.betterlett{font-family: 'betterlett' !important;}
+
+						@font-face {
+					font-family: 'the-wedding-signatur';
+					src: url('9253The-Wedding-Signatur.woff2') format('woff2'),
+						url('9253The-Wedding-Signatur.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.the-wedding-signatur{font-family: 'the-wedding-signatur' !important;}
+
+						@font-face {
+					font-family: 'barett-street';
+					src: url('6749Barett-Street.woff2') format('woff2'),
+						url('6749Barett-Street.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.barett-street{font-family: 'barett-street' !important;}
+
+						@font-face {
+					font-family: 'asian-hiro';
+					src: url('8897Asian-Hiro.woff2') format('woff2'),
+						url('8897Asian-Hiro.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.asian-hiro{font-family: 'asian-hiro' !important;}
+
+						@font-face {
+					font-family: 'veryberry';
+					src: url('9095VeryBerry.woff2') format('woff2'),
+						url('9095VeryBerry.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.veryberry{font-family: 'veryberry' !important;}
+
+						@font-face {
+					font-family: 'edwardian-script';
+					src: url('2108Edwardian-Script.woff2') format('woff2'),
+						url('2108Edwardian-Script.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.edwardian-script{font-family: 'edwardian-script' !important;}
+
+						@font-face {
+					font-family: 'basmala';
+					src: url('2081Basmala.woff2') format('woff2'),
+						url('2081Basmala.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.basmala{font-family: 'basmala' !important;}
+
+						@font-face {
+					font-family: 'nurokhim';
+					src: url('910Nurokhim.woff2') format('woff2'),
+						url('910Nurokhim.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.nurokhim{font-family: 'nurokhim' !important;}
+
+						@font-face {
+					font-family: 'bahagia';
+					src: url('2191Bahagia.woff2') format('woff2'),
+						url('2191Bahagia.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.bahagia{font-family: 'bahagia' !important;}
+
+						@font-face {
+					font-family: 'death-star';
+					src: url('2742Death-Star.woff2') format('woff2'),
+						url('2742Death-Star.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.death-star{font-family: 'death-star' !important;}
+
+						@font-face {
+					font-family: 'star-jedi';
+					src: url('2146Star-Jedi.woff2') format('woff2'),
+						url('2146Star-Jedi.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.star-jedi{font-family: 'star-jedi' !important;}
+
+						@font-face {
+					font-family: 'star-jedi-outline';
+					src: url('6464Star-Jedi-Outline.woff2') format('woff2'),
+						url('6464Star-Jedi-Outline.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.star-jedi-outline{font-family: 'star-jedi-outline' !important;}
+
+						@font-face {
+					font-family: 'star-jedi-se';
+					src: url('3731Star-Jedi-Se.woff2') format('woff2'),
+						url('3731Star-Jedi-Se.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.star-jedi-se{font-family: 'star-jedi-se' !important;}
+
+						@font-face {
+					font-family: 'philosopher';
+					src: url('5662Philosopher.woff2') format('woff2'),
+						url('5662Philosopher.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.philosopher{font-family: 'philosopher' !important;}
+
+						@font-face {
+					font-family: 'taken-by-vultures';
+					src: url('7708Taken-by-Vultures.woff2') format('woff2'),
+						url('7708Taken-by-Vultures.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.taken-by-vultures{font-family: 'taken-by-vultures' !important;}
+
+						@font-face {
+					font-family: 'taken-by-vulture-alt';
+					src: url('8145Taken-by-Vulture-Alt.woff2') format('woff2'),
+						url('8145Taken-by-Vulture-Alt.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.taken-by-vulture-alt{font-family: 'taken-by-vulture-alt' !important;}
+
+						@font-face {
+					font-family: 'dream-cottage';
+					src: url('5585Dream-Cottage.woff2') format('woff2'),
+						url('5585Dream-Cottage.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.dream-cottage{font-family: 'dream-cottage' !important;}
+
+						@font-face {
+					font-family: 'heaven-faith';
+					src: url('2895Heaven-Faith.woff2') format('woff2'),
+						url('2895Heaven-Faith.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.heaven-faith{font-family: 'heaven-faith' !important;}
+
+						@font-face {
+					font-family: 'aston-script';
+					src: url('8571Aston-Script.woff2') format('woff2'),
+						url('8571Aston-Script.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.aston-script{font-family: 'aston-script' !important;}
+
+						@font-face {
+					font-family: 'berlin-sans';
+					src: url('775Berlin-Sans.woff2') format('woff2'),
+						url('775Berlin-Sans.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.berlin-sans{font-family: 'berlin-sans' !important;}
+
+						@font-face {
+					font-family: 'lovelace';
+					src: url('2991Lovelace.woff2') format('woff2'),
+						url('2991Lovelace.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.lovelace{font-family: 'lovelace' !important;}
+
+						@font-face {
+					font-family: 'efco-brookshire';
+					src: url('1834Efco-Brookshire.woff2') format('woff2'),
+						url('1834Efco-Brookshire.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.efco-brookshire{font-family: 'efco-brookshire' !important;}
+
+						@font-face {
+					font-family: 'roxborough-cf';
+					src: url('8812Roxborough-CF.woff2') format('woff2'),
+						url('8812Roxborough-CF.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.roxborough-cf{font-family: 'roxborough-cf' !important;}
+
+						@font-face {
+					font-family: 'moontime';
+					src: url('3132Moontime.woff2') format('woff2'),
+						url('3132Moontime.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.moontime{font-family: 'moontime' !important;}
+
+						@font-face {
+					font-family: 'bailey';
+					src: url('96Bailey.woff2') format('woff2'),
+						url('96Bailey.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.bailey{font-family: 'bailey' !important;}
+
+						@font-face {
+					font-family: 'eleanor';
+					src: url('9767Eleanor.woff2') format('woff2'),
+						url('9767Eleanor.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.eleanor{font-family: 'eleanor' !important;}
+
+						@font-face {
+					font-family: 'michland';
+					src: url('4747Michland.woff2') format('woff2'),
+						url('4747Michland.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.michland{font-family: 'michland' !important;}
+
+						@font-face {
+					font-family: 'sansilk';
+					src: url('146Sansilk.woff2') format('woff2'),
+						url('146Sansilk.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.sansilk{font-family: 'sansilk' !important;}
+
+						@font-face {
+					font-family: 'gingsul';
+					src: url('1310Gingsul.woff2') format('woff2'),
+						url('1310Gingsul.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.gingsul{font-family: 'gingsul' !important;}
+
+						@font-face {
+					font-family: 'brittany';
+					src: url('3224Brittany.woff2') format('woff2'),
+						url('3224Brittany.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.brittany{font-family: 'brittany' !important;}
+
+						@font-face {
+					font-family: 'barokah';
+					src: url('8365Barokah.woff2') format('woff2'),
+						url('8365Barokah.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.barokah{font-family: 'barokah' !important;}
+
+						@font-face {
+					font-family: 'dezilt';
+					src: url('1892DEZILT.woff2') format('woff2'),
+						url('1892DEZILT.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.dezilt{font-family: 'dezilt' !important;}
+
+						@font-face {
+					font-family: 'gemunu-libre';
+					src: url('4496GEMUNU-LIBRE.woff2') format('woff2'),
+						url('4496GEMUNU-LIBRE.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.gemunu-libre{font-family: 'gemunu-libre' !important;}
+
+						@font-face {
+					font-family: 'poppin-regular';
+					src: url('5111Poppin-Regular.woff2') format('woff2'),
+						url('5111Poppin-Regular.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.poppin-regular{font-family: 'poppin-regular' !important;}
+
+						@font-face {
+					font-family: 'shlop';
+					src: url('4433Shlop.woff2') format('woff2'),
+						url('4433Shlop.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.shlop{font-family: 'shlop' !important;}
+
+						@font-face {
+					font-family: 'alta-regular';
+					src: url('8682Alta-Regular.woff2') format('woff2'),
+						url('8682Alta-Regular.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.alta-regular{font-family: 'alta-regular' !important;}
+
+						@font-face {
+					font-family: 'zapfino';
+					src: url('7009Zapfino.woff2') format('woff2'),
+						url('7009Zapfino.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.zapfino{font-family: 'zapfino' !important;}
+
+						@font-face {
+					font-family: 'andrea-bellarosa';
+					src: url('7997Andrea-Bellarosa.woff2') format('woff2'),
+						url('7997Andrea-Bellarosa.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.andrea-bellarosa{font-family: 'andrea-bellarosa' !important;}
+
+						@font-face {
+					font-family: 'iskry-regular';
+					src: url('7568Iskry-Regular.woff2') format('woff2'),
+						url('7568Iskry-Regular.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.iskry-regular{font-family: 'iskry-regular' !important;}
+
+						@font-face {
+					font-family: 'ivymode-regular';
+					src: url('4096IvyMode-Regular.woff2') format('woff2'),
+						url('4096IvyMode-Regular.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.ivymode-regular{font-family: 'ivymode-regular' !important;}
+
+						@font-face {
+					font-family: 'meshed-display';
+					src: url('7047Meshed-Display.woff2') format('woff2'),
+						url('7047Meshed-Display.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.meshed-display{font-family: 'meshed-display' !important;}
+
+						@font-face {
+					font-family: 'qene-g-outline';
+					src: url('5296Qene-G-Outline.woff2') format('woff2'),
+						url('5296Qene-G-Outline.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.qene-g-outline{font-family: 'qene-g-outline' !important;}
+
+						@font-face {
+					font-family: 'qene-g-regular';
+					src: url('5881Qene-G-Regular.woff2') format('woff2'),
+						url('5881Qene-G-Regular.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.qene-g-regular{font-family: 'qene-g-regular' !important;}
+
+						@font-face {
+					font-family: 'qene-g-script';
+					src: url('6678Qene-G-Script.woff2') format('woff2'),
+						url('6678Qene-G-Script.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.qene-g-script{font-family: 'qene-g-script' !important;}
+
+						@font-face {
+					font-family: 'shelley-andante-bt';
+					src: url('5812Shelley-Andante-BT.woff2') format('woff2'),
+						url('5812Shelley-Andante-BT.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.shelley-andante-bt{font-family: 'shelley-andante-bt' !important;}
+
+						@font-face {
+					font-family: 'silent-caroline';
+					src: url('2132Silent-Caroline.woff2') format('woff2'),
+						url('2132Silent-Caroline.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.silent-caroline{font-family: 'silent-caroline' !important;}
+
+						@font-face {
+					font-family: 'bri-neue';
+					src: url('1517BRI-Neue.woff2') format('woff2'),
+						url('1517BRI-Neue.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.bri-neue{font-family: 'bri-neue' !important;}
+
+						@font-face {
+					font-family: 'lego-2';
+					src: url('1002LEGO-2.woff2') format('woff2'),
+						url('1002LEGO-2.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.lego-2{font-family: 'lego-2' !important;}
+
+						@font-face {
+					font-family: 'retro-computer';
+					src: url('9365Retro-Computer.woff2') format('woff2'),
+						url('9365Retro-Computer.woff') format('woff');
+					   font-display: auto;
+				}
+
+				.retro-computer{font-family: 'retro-computer' !important;}
+
+						@font-face {
+					font-family: 'amarillo';
+					src: url('4375Amarillo.woff2') format('woff2'),
+						url('4375Amarillo.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.amarillo{font-family: 'amarillo' !important;}
+
+						@font-face {
+					font-family: 'bryndan-white';
+					src: url('737Bryndan-White.woff2') format('woff2'),
+						url('737Bryndan-White.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.bryndan-white{font-family: 'bryndan-white' !important;}
+
+						@font-face {
+					font-family: 'tw-cen-mt';
+					src: url('8448TW-Cen-MT.woff2') format('woff2'),
+						url('8448TW-Cen-MT.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.tw-cen-mt{font-family: 'tw-cen-mt' !important;}
+
+						@font-face {
+					font-family: 'zootopia';
+					src: url('9465Zootopia.woff2') format('woff2'),
+						url('9465Zootopia.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.zootopia{font-family: 'zootopia' !important;}
+
+						@font-face {
+					font-family: 'playfull';
+					src: url('7066Playfull.woff2') format('woff2'),
+						url('7066Playfull.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.playfull{font-family: 'playfull' !important;}
+
+						@font-face {
+					font-family: 'jack-armstrong';
+					src: url('4205Jack-Armstrong.woff2') format('woff2'),
+						url('4205Jack-Armstrong.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.jack-armstrong{font-family: 'jack-armstrong' !important;}
+
+						@font-face {
+					font-family: 'beloved-sans';
+					src: url('1050Beloved-Sans.woff2') format('woff2'),
+						url('1050Beloved-Sans.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.beloved-sans{font-family: 'beloved-sans' !important;}
+
+						@font-face {
+					font-family: 'beloved-script';
+					src: url('1835Beloved-Script.woff2') format('woff2'),
+						url('1835Beloved-Script.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.beloved-script{font-family: 'beloved-script' !important;}
+
+						@font-face {
+					font-family: 'alviona';
+					src: url('9295Alviona.woff2') format('woff2'),
+						url('9295Alviona.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.alviona{font-family: 'alviona' !important;}
+
+						@font-face {
+					font-family: 'bellerose';
+					src: url('8512bellerose.woff2') format('woff2'),
+						url('8512bellerose.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.bellerose{font-family: 'bellerose' !important;}
+
+						@font-face {
+					font-family: 'market-deco';
+					src: url('1471Market-Deco.woff2') format('woff2'),
+						url('1471Market-Deco.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.market-deco{font-family: 'market-deco' !important;}
+
+						@font-face {
+					font-family: 'atlantic-cruise';
+					src: url('1220Atlantic-Cruise.woff2') format('woff2'),
+						url('1220Atlantic-Cruise.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.atlantic-cruise{font-family: 'atlantic-cruise' !important;}
+
+						@font-face {
+					font-family: 'haarlem-deco';
+					src: url('4336Haarlem-Deco.woff2') format('woff2'),
+						url('4336Haarlem-Deco.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.haarlem-deco{font-family: 'haarlem-deco' !important;}
+
+						@font-face {
+					font-family: 'mahaputra';
+					src: url('7711Mahaputra.woff2') format('woff2'),
+						url('7711Mahaputra.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.mahaputra{font-family: 'mahaputra' !important;}
+
+						@font-face {
+					font-family: 'samarkan';
+					src: url('8379Samarkan.woff2') format('woff2'),
+						url('8379Samarkan.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.samarkan{font-family: 'samarkan' !important;}
+
+						@font-face {
+					font-family: 'trajan-pro';
+					src: url('9508Trajan-Pro.woff2') format('woff2'),
+						url('9508Trajan-Pro.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.trajan-pro{font-family: 'trajan-pro' !important;}
+
+						@font-face {
+					font-family: 'blosta-script';
+					src: url('3872Blosta-Script.woff2') format('woff2'),
+						url('3872Blosta-Script.woff') format('woff');
+					font-weight: 100; font-style: normal;  font-display: auto;
+				}
+
+				.blosta-script{font-family: 'blosta-script' !important;}
+
+						@font-face {
+					font-family: 'showtime';
+					src: url('2900Showtime.woff2') format('woff2'),
+						url('2900Showtime.woff') format('woff');
+					font-weight: 100; font-style: normal; font-stretch: normal; font-display: auto;
+				}
+
+				.showtime{font-family: 'showtime' !important;}
+
+						@font-face {
+					font-family: 'night-circus';
+					src: url('2950Night-Circus.woff2') format('woff2'),
+						url('2950Night-Circus.woff') format('woff');
+					font-weight: 100; font-style: normal; font-stretch: normal; font-display: auto;
+				}
+
+				.night-circus{font-family: 'night-circus' !important;}
+
+						@font-face {
+					font-family: 'amsterdam-one';
+					src: url('1210Amsterdam-One.woff2') format('woff2'),
+						url('1210Amsterdam-One.woff') format('woff');
+					font-weight: 100; font-style: normal; font-stretch: normal; font-display: auto;
+				}
+
+				.amsterdam-one{font-family: 'amsterdam-one' !important;}
+
+						@font-face {
+					font-family: 'times';
+					src: url('891Times.woff2') format('woff2'),
+						url('891Times.woff') format('woff');
+					font-weight: 100; font-style: normal; font-stretch: normal; font-display: auto;
+				}
+
+				.times{font-family: 'times' !important;}
+
+						@font-face {
+					font-family: 'cochin';
+					src: url('2739Cochin.woff2') format('woff2'),
+						url('2739Cochin.woff') format('woff');
+					font-weight: 100; font-style: normal; font-stretch: normal; font-display: auto;
+				}
+
+				.cochin{font-family: 'cochin' !important;}
+
+		
